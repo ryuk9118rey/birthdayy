@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Kookieeee 💗</title>
+
+<style>
+*{box-sizing:border-box}
+
+:root{
+  --bg1:#fff0f4;
+  --bg2:#f4dbe6;
+  --bg3:#ddbcd3;
+  --bg4:#c39ab9;
+
+  --text-strong:#4b2b35;
+  --text-soft:#6b3a4a;
+}
+
+body{
+  margin:0;
+  font-family:Georgia,serif;
+  overflow-x:hidden;
+  background:linear-gradient(180deg,var(--bg1),var(--bg2),var(--bg3),var(--bg4));
+  transition:background 8s ease;
+}
+
+/* ---------- SECTIONS ---------- */
+section{
+  min-height:100vh;
+  padding:80px 40px;
+  text-align:center;
+}
+
+/* ---------- TREES ---------- */
+.tree{
+  position:fixed;
+  bottom:-20px;
+  width:280px;
+  z-index:1;
+  pointer-events:none;
+  transform-origin:bottom center;
+  animation:sway 6s ease-in-out infinite alternate;
+}
+.tree.left{left:-60px}
+.tree.right{right:-60px;transform:scaleX(-1)}
+
+@keyframes sway{
+  from{transform:rotate(-1deg)}
+  to{transform:rotate(1.5deg)}
+}
+
+/* ---------- LEAVES ---------- */
+.leaf{
+  position:fixed;
+  top:-40px;
+  font-size:22px;
+  opacity:.8;
+  z-index:2;
+  animation:leafFall linear infinite;
+  pointer-events:none;
+}
+@keyframes leafFall{
+  to{transform:translate(140px,110vh) rotate(360deg)}
+}
+
+/* ---------- CLOUDS ---------- */
+.cloud{
+  position:fixed;
+  font-size:70px;
+  opacity:.6;
+  z-index:0;
+  pointer-events:none;
+  animation:cloudMove 70s linear infinite;
+}
+.cloud.right{top:140px;animation-duration:90s}
+@keyframes cloudMove{
+  from{transform:translateX(-150px)}
+  to{transform:translateX(110vw)}
+}
+
+/* ---------- KUKU ---------- */
+#kuku{
+  position:fixed;
+  font-size:60px;
+  z-index:10;
+  transition:transform 6s ease-in-out;
+}
+#kuku-text{
+  position:fixed;
+  font-family:cursive;
+  font-size:18px;
+  background:rgba(255,255,255,.85);
+  padding:10px 16px;
+  border-radius:18px;
+  color:#7a2f45;
+  z-index:10;
+  max-width:220px;
+  transition:transform 6s ease-in-out;
+}
+
+/* ---------- TEXT ---------- */
+.big{
+  font-size:34px;
+  color:var(--text-strong);
+  transition:color 4s ease;
+}
+.soft{
+  font-size:20px;
+  color:var(--text-soft);
+  transition:color 4s ease;
+}
+
+/* ---------- BIRTHDAY ---------- */
+.birthday{
+  font-family:"Comic Sans MS",cursive;
+  font-size:32px;
+  color:#ffd6ea;
+  padding:30px;
+  border-radius:30px;
+  border:3px dashed #ffb6d5;
+  background:rgba(30,10,50,.6);
+  animation:glow 3s infinite alternate;
+  display:inline-block;
+}
+@keyframes glow{
+  from{box-shadow:0 0 15px #6cf}
+  to{box-shadow:0 0 30px #fff}
+}
+
+/* ---------- HEART ---------- */
+#heartTree{
+  width:320px;
+  margin:40px auto 0;
+  animation:grow 6s ease forwards;
+}
+@keyframes grow{
+  from{transform:scale(0);opacity:0}
+  to{transform:scale(1);opacity:1}
+}
+
+/* ---------- FIREWORKS ---------- */
+#fireworks{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:9;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌳 LEFT TREE (LIGHT COLORS) -->
+<svg class="tree left" viewBox="0 0 300 450">
+  <path fill="#8b5a46"
+        d="M150 450 C140 360,130 300,135 250 C120 200,110 150,140 100
+           C150 70,160 70,170 100 C200 150,190 200,175 250
+           C180 300,170 360,160 450 Z"/>
+  <path fill="#f5c9df"
+        d="M80 150 C20 60,140 -10,220 80 C300 150,240 260,150 250
+           C60 260,0 180,80 150 Z"/>
+  <circle cx="90" cy="140" r="45" fill="#f1a8cb"/>
+  <circle cx="200" cy="130" r="50" fill="#f1a8cb"/>
+  <circle cx="150" cy="210" r="60" fill="#e67fb2"/>
+</svg>
+
+<!-- 🌳 RIGHT TREE (LIGHT COLORS) -->
+<svg class="tree right" viewBox="0 0 300 450">
+  <path fill="#8b5a46"
+        d="M150 450 C140 360,130 300,135 250 C120 200,110 150,140 100
+           C150 70,160 70,170 100 C200 150,190 200,175 250
+           C180 300,170 360,160 450 Z"/>
+  <path fill="#f5c9df"
+        d="M80 150 C20 60,140 -10,220 80 C300 150,240 260,150 250
+           C60 260,0 180,80 150 Z"/>
+  <circle cx="90" cy="140" r="45" fill="#f1a8cb"/>
+  <circle cx="200" cy="130" r="50" fill="#f1a8cb"/>
+  <circle cx="150" cy="210" r="60" fill="#e67fb2"/>
+</svg>
+
+<!-- ☁️ CLOUDS -->
+<div class="cloud">☁️</div>
+<div class="cloud right">☁️</div>
+
+<!-- 🐱 KUKU -->
+<div id="kuku">🐱</div>
+<div id="kuku-text">Hi hi 🐾</div>
+
+<!-- 🌸 CONTENT -->
+<section><div class="big">Hey… look what I made for you 🌸</div></section>
+<section><div class="big">Say hii to kukuu,<br>Scroll slowly… Kukuu will guide you 🍁</div></section>
+<section><div class="big">You Know what , i have a lot to say to you 🍁</div></section>
+<section><div class="big">There are things I feel but words fall short…
+    so, here we go !
+</div></section>
+<section><div class="soft">  Okay okay, first of all—HAPPY BIRTHDAY to my favorite human 🎂💛<br>
+    <br>
+And no, this is not me being dramatic (okay maybe a little), but today is about YOU.<br>
+You already know I’ve had feelings for you forever, so let’s not pretend this is shocking <br>news 😌
+But today isn’t about how I fell for you.<br>
+It’s about why I keep falling for you… again and again.<br>
+<br>
+I love the way you carry such positive vibes everywhere. Like, how do you even do that?<br>
+ I’ve never seen you hate anyone. You include everyone, you’re kind without trying,<br>
+  and you make people feel comfortable just by being yourself. That’s rare. That’s you.<br>
+  <br>
+And CAN WE TALK about your clingy side for a second??<br>
+Because omg—when you get all baby around me, staying close, always touching me,<br> 
+laughing at literally nothing, not caring who’s watching… I melt. Completely.<br>
+The way you act like my baby, the way you hold on to me like the world can wait—your <br>
+cuteness should honestly be make me melt riht there.<br>
+<br>
+You’re soft, you’re warm, you’re silly, you’re affectionate—and I love how you’re exactly<br>
+ like me in that way. No fake acting, no “log kya sochenge.” Just us, being us. And that’s <br>
+ one of my favorite things about you.<br>
+You already know your worth, but still—let me remind you on your birthday:<br>
+you are GOAT, bestttt, God’s favorite child fr.<br>
+You deserve all the love, success, happiness, and good things coming your way. And trust me<br>
+ you’re going to make it. I see it. I feel it. I know it.<br>
+ <br>
+So today, officially, clearly, without drifting off topic (I’m trying 😭):<br>
+<br>
+<br>
+Dear Varun, I choose you.<br>
+I want to be with you.<br>
+I want you close.<br>
+And yes, this year’s gift is me 🎁<br>
+<br>
+I’ll always wish for your success, your peace, your smile. And happiness? <br>
+Leave that part to me—I’ll make sure you never sleep feeling sad, if I can help it.<br>
+You make me happy. You make me laugh, blush, giggle like an idiot. You’re my sunshine—the warm kind, <br>
+the comforting kind. The kind that makes everything feel okay.<br>
+Messi-level best, obviously 😉<br>
+And I’m never, ever going to regret falling for you. Not once.<br>
+<br>
+I LOVE YOU so much.<br>
+Never letting you go.<br>
+Happiest birthday, my clingy, cute, amazing boy 💛✨<br><br><br><br><br></div></section>
+<section><div class="soft">Still scrolling? Good 😌</div></section>
+<section><div class="soft">Almost there…</div></section>
+
+<section>
+  <div class="birthday">Wish you a very<br> Happieee Birthday, Kookieeee,<br>
+    My Love🎂💗<br></div>
+  <svg id="heartTree" viewBox="0 0 200 200">
+    <path fill="#ff8acb"
+          d="M100 40 C60 0,0 60,100 180 C200 60,140 0,100 40 Z"/>
+  </svg>
+</section>
+
+<canvas id="fireworks"></canvas>
+
+<script>
+/* 🍁 LEAVES */
+for(let i=0;i<28;i++){
+  const l=document.createElement("div");
+  l.className="leaf";
+  l.innerText=["🌸","🍃","🍁"][Math.floor(Math.random()*3)];
+  l.style.left=Math.random()*100+"vw";
+  l.style.animationDuration=6+Math.random()*6+"s";
+  document.body.appendChild(l);
+}
+
+/* 🐱 KUKU MOVEMENT */
+const kuku=document.getElementById("kuku");
+const text=document.getElementById("kuku-text");
+const msgs=["Hey you…","oyeee cutiee","look at me, i am here","heyy, thiss side","someone loves you alot","She made this…","Smile 😊 and let's read together","Still here 💗","scroll baby","Okay last one"];
+
+function moveKuku(){
+  const x=Math.random()*(innerWidth-160);
+  const y=Math.random()*(innerHeight-240);
+  kuku.style.transform=`translate(${x}px,${y}px)`;
+  text.style.transform=`translate(${x+70}px,${y}px)`;
+  text.innerText=msgs[Math.floor(Math.random()*msgs.length)];
+}
+setInterval(moveKuku,6000);
+moveKuku();
+
+/* 🌙 BACKGROUND + TEXT TRANSITION */
+addEventListener("scroll",()=>{
+  const p=scrollY/(document.body.scrollHeight-innerHeight);
+  document.body.style.background=
+  `linear-gradient(180deg,
+    hsl(330,80%,${90-45*p}%),
+    hsl(300,60%,${80-55*p}%),
+    hsl(260,50%,${55-40*p}%),
+    hsl(230,40%,${25-20*p}%))`;
+
+  document.documentElement.style.setProperty(
+    "--text-strong",`hsl(330,60%,${35+40*p}%)`
+  );
+  document.documentElement.style.setProperty(
+    "--text-soft",`hsl(330,40%,${45+40*p}%)`
+  );
+});
+
+/* 🎆 FIREWORKS */
+const c=document.getElementById("fireworks"),ctx=c.getContext("2d");
+function resize(){c.width=innerWidth;c.height=innerHeight}
+resize();addEventListener("resize",resize);
+
+let fw=[];
+function Fire(x,y){
+  const col=["#7dd3fc","#fde68a","#c4b5fd","#ffffff"];
+  this.p=[...Array(40)].map(()=>({
+    x,y,a:Math.random()*6.28,s:2+Math.random()*3,l:60,
+    c:col[Math.floor(Math.random()*col.length)]
+  }));
+}
+(function anim(){
+  ctx.clearRect(0,0,c.width,c.height);
+  fw.forEach((o,i)=>{
+    o.p.forEach(p=>{
+      p.x+=Math.cos(p.a)*p.s;
+      p.y+=Math.sin(p.a)*p.s;
+      p.l--;
+      ctx.fillStyle=p.c;
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,2,0,6.28);
+      ctx.fill();
+    });
+    o.p=o.p.filter(p=>p.l>0);
+    if(!o.p.length)fw.splice(i,1);
+  });
+  requestAnimationFrame(anim);
+})();
+setInterval(()=>fw.push(new Fire(Math.random()*innerWidth,Math.random()*innerHeight*.6)),2200);
+</script>
+
+</body>
+</html>
